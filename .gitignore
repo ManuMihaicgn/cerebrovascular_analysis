@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+/data/*
+!/data/README.md
+/results/*
+!/results/README.md
+/figures/*
+!/figures/README.md
